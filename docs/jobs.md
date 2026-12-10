@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, SAT SĂLICEA COM. CIURILA, G SĂLICEA, NR.104F |
 | Website | [https://www.rebeldot.com](https://www.rebeldot.com) |
 | Careers | [https://careers.rebeldot.com](https://careers.rebeldot.com) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
-## Current Job Listings (12)
+## Current Job Listings (13)
 
-_Generated: 2026-12-09T19:29:45.099Z_
+_Generated: 2026-12-10T21:28:03.311Z_
 
 ### DevOps Engineer (with Azure)
 
@@ -92,6 +92,13 @@ _Generated: 2026-12-09T19:29:45.099Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca, Brasov, Oradea
 - **Tags:** ai, data
+- **Status:** scraped
+
+### Product Manager
+
+- **URL:** [https://careers.rebeldot.com/jobs/8065177-product-manager](https://careers.rebeldot.com/jobs/8065177-product-manager)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca, Brasov, Oradea
 - **Status:** scraped
 
 ### Lead GenAI Engineer
