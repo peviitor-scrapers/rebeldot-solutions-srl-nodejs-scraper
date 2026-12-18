@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, SAT SĂLICEA COM. CIURILA, G SĂLICEA, NR.104F |
 | Website | [https://www.rebeldot.com](https://www.rebeldot.com) |
 | Careers | [https://careers.rebeldot.com](https://careers.rebeldot.com) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
-## Current Job Listings (13)
+## Current Job Listings (12)
 
-_Generated: 2026-12-17T11:57:52.323Z_
+_Generated: 2026-12-18T11:39:59.258Z_
 
 ### DevOps Engineer (with Azure)
 
@@ -38,13 +38,6 @@ _Generated: 2026-12-17T11:57:52.323Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca, Brasov, Oradea
 - **Tags:** ai, data
-- **Status:** scraped
-
-### Business Analyst
-
-- **URL:** [https://careers.rebeldot.com/jobs/8768052-business-analyst](https://careers.rebeldot.com/jobs/8768052-business-analyst)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca, Brasov, Oradea
 - **Status:** scraped
 
 ### Creative Designer
