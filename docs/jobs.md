@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, SAT SĂLICEA COM. CIURILA, G SĂLICEA, NR.104F |
 | Website | [https://www.rebeldot.com](https://www.rebeldot.com) |
 | Careers | [https://careers.rebeldot.com](https://careers.rebeldot.com) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
-## Current Job Listings (12)
+## Current Job Listings (11)
 
-_Generated: 2026-12-18T11:39:59.258Z_
+_Generated: 2026-12-19T11:05:44.622Z_
 
 ### DevOps Engineer (with Azure)
 
@@ -77,14 +77,6 @@ _Generated: 2026-12-18T11:39:59.258Z_
 - **URL:** [https://careers.rebeldot.com/jobs/8473598-microsoft-copilot-engineer-power-platform-engineer](https://careers.rebeldot.com/jobs/8473598-microsoft-copilot-engineer-power-platform-engineer)
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca, Brasov, Oradea
-- **Status:** scraped
-
-### Senior Data Engineer
-
-- **URL:** [https://careers.rebeldot.com/jobs/8137998-senior-data-engineer](https://careers.rebeldot.com/jobs/8137998-senior-data-engineer)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca, Brasov, Oradea
-- **Tags:** ai, data
 - **Status:** scraped
 
 ### Product Manager
