@@ -7,14 +7,14 @@
 | CIF | 39271439 |
 | Brand | RebelDot |
 | Status | activ |
-| Location | JUD. CLUJ, SAT SĂLICEA COM. CIURILA, G SĂLICEA, NR.104F |
+| Location | Cluj-Napoca |
 | Website | [https://www.rebeldot.com](https://www.rebeldot.com) |
 | Careers | [https://careers.rebeldot.com](https://careers.rebeldot.com) |
-| Last Scraped | 2026-12-19 |
+| Last Scraped | 2026-12-20 |
 
 ## Current Job Listings (11)
 
-_Generated: 2026-12-19T11:05:44.622Z_
+_Generated: 2026-12-20T11:15:37.266Z_
 
 ### DevOps Engineer (with Azure)
 
