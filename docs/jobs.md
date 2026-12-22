@@ -10,11 +10,11 @@
 | Location | Cluj-Napoca |
 | Website | [https://www.rebeldot.com](https://www.rebeldot.com) |
 | Careers | [https://careers.rebeldot.com](https://careers.rebeldot.com) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
 ## Current Job Listings (11)
 
-_Generated: 2026-12-21T13:37:33.522Z_
+_Generated: 2026-12-22T13:00:53.969Z_
 
 ### DevOps Engineer (with Azure)
 
