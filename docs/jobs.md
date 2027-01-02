@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, SAT SĂLICEA COM. CIURILA, G SĂLICEA, NR.104F |
 | Website | [https://www.rebeldot.com](https://www.rebeldot.com) |
 | Careers | [https://careers.rebeldot.com](https://careers.rebeldot.com) |
-| Last Scraped | 2026-12-31 |
+| Last Scraped | 2027-01-02 |
 
 ## Current Job Listings (11)
 
-_Generated: 2026-12-31T13:32:00.850Z_
+_Generated: 2027-01-02T12:41:34.229Z_
 
 ### DevOps Engineer (with Azure)
 
